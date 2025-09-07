@@ -1,0 +1,1 @@
+{"name":"testprogram","version":"1.0.0","description":"Ein kleines Testprogramm","main":"index.js","type":"module","bin":{"test":"./index.js"},"scripts":{"test":"node index.js"},"author":"","license":"ISC"}
